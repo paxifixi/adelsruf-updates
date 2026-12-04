@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.paxifixi.adelsruf": {
-      "versionCode": 42,
-      "versionName": "0.2.40-test",
-      "size": 18280627,
-      "sha256": "2a2292333a448d4ffae3e41d37c9a1af780c2d1ac87352bb129029f9b0118696",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-test-0.2.40.apk",
-      "notes": "In-App-Updater (wie Flimmer), 4-Spalten App-Launcher, optionales Dorfpanorama, Vollbild-Minimap & 3×3-Karten-Popup, mobiles Hauptgebäude, Rekrutieren mit Touch-Slider, 2-Spalten-Versammlungsplatz, Kampfberichte & Dorf-/Spieler-/Stamminfo im Original-Stil"
+      "versionCode": 43,
+      "versionName": "0.2.41-test",
+      "size": 18280675,
+      "sha256": "a3311fa9c75ebd9387754e7f48fa1aaf37314938dbb173f965bc79b228ddfecd",
+      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-test-0.2.41.apk",
+      "notes": "Fix für die Dorfpanorama-Ansicht: Das Dorf füllt jetzt die volle Höhe und lässt sich flüssig horizontal von links nach rechts wischen."
     }
   }
 }
