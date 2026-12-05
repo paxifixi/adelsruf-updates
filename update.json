@@ -3,10 +3,10 @@
     "de.paxifixi.adelsruf": {
       "versionCode": 54,
       "versionName": "0.3.7.3",
-      "size": 18221657,
-      "sha256": "ce9140333299d6e8c575fff7b17d01de7c81047c1d57b51abc0d8807fc1b5f91",
+      "size": 18221665,
+      "sha256": "0317c08a7284455aaa8ba11c34021f19054b4f5d70edce6441490775658615bb",
       "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.3.7.3.apk",
-      "notes": "Mini-Test-Update 0.3.7.3 zum Live-Test des Shizuku-1-Klick-Updaters."
+      "notes": "Adelsruf 0.3.7.3 (offiziell mit Release-Keystore signiert): Shizuku-1-Klick-Update jetzt mit passender Signatur!"
     }
   }
 }
