@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.paxifixi.adelsruf": {
-      "versionCode": 52,
-      "versionName": "0.3.7.1",
-      "size": 18221597,
-      "sha256": "ebf39545535fff9b526bcfdf61e8e2c8a83d3916e72afbc32309824ea1ecb52e",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.3.7.1.apk",
-      "notes": "Mini-Test-Update 0.3.7.1 zum Live-Test des neuen Shizuku-1-Klick-Updaters."
+      "versionCode": 53,
+      "versionName": "0.3.7.2",
+      "size": 18221665,
+      "sha256": "f802941a7a2fe08a2fe14f11b6a852c36fc77f32c0ae3f4c8cf10634bfd79b1b",
+      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.3.7.2.apk",
+      "notes": "Adelsruf 0.3.7.2: Shizuku nutzt jetzt cmd package install -r -S (ohne blockiertes -i com.android.vending) und zeigt Shizuku-Status & eventuelle Fallback-Gründe direkt an."
     }
   }
 }
