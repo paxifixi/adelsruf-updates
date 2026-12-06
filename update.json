@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.paxifixi.adelsruf": {
-      "versionCode": 61,
-      "versionName": "0.4.4.2",
-      "size": 18238353,
-      "sha256": "85d2e455ad5cd89e1fb17798fae4d70de5b1884800411a65b385bbfa979652e5",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.4.2.apk",
-      "notes": "Adelsruf 0.4.4.2: Im Farm-Manager sind jetzt auch reine Späh-Vorlagen (z. B. nur 1 Späher ohne Beutetruppen) zum regelmäßigen Scannen möglich."
+      "versionCode": 62,
+      "versionName": "0.4.4.3",
+      "size": 18238369,
+      "sha256": "bbcafb637605b0c6f342c10662bc1818cc40161998b17d9379a5027c9a8ffd4d",
+      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.4.3.apk",
+      "notes": "Adelsruf 0.4.4.3: Dorf-Schnellzugriff ersetzt Befehle durch ⚙️ Manager (Account-Manager) und zeigt 🐎 Farmen kompakt in einer Zeile."
     }
   }
 }
