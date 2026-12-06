@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.paxifixi.adelsruf": {
-      "versionCode": 56,
-      "versionName": "0.4.1",
-      "size": 18234405,
-      "sha256": "6d6e235dd56b3e9f3f6e2078d3116a69c4f050d475dc6e583e0d3a6d91bd8007",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.1.apk",
-      "notes": "Adelsruf 0.4.1: Rückwirkende Gebäudebelohnungen für laufende Welten (Mensch & KI) + Nachberechnungsdauer pro Spielgeschwindigkeit (1× bis 1000×) individuell einstellbar."
+      "versionCode": 57,
+      "versionName": "0.4.2",
+      "size": 18236105,
+      "sha256": "df3c1756acdbb3788b8a16c401e242aff826af45ac802024d842989b9c3fad96",
+      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.2.apk",
+      "notes": "Adelsruf 0.4.2: Hauptgebäude zeigt Punkte der nächsten Ausbaustufe (+X P.) + Farm-Manager mit 1-Klick-Zugang (Dorf & Menü), Schnellfarm-Leiste im Dorf und beliebig vielen eigenen Farm-Vorlagen."
     }
   }
 }
