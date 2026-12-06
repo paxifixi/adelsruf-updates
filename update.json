@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.paxifixi.adelsruf": {
-      "versionCode": 58,
-      "versionName": "0.4.3",
-      "size": 18236465,
-      "sha256": "4aef95b75f238073dcb29b4b68bbc9dd2d54761bba72254e0e372e319ffa13d6",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.3.apk",
-      "notes": "Adelsruf 0.4.3: KI-Farm-Aktivität während Abwesenheit je Spieltempo reduziert (je schneller die Welt, desto zurückhaltender) + Farm-Vorlagen werden pro Welt separat gespeichert."
+      "versionCode": 59,
+      "versionName": "0.4.4",
+      "size": 18238197,
+      "sha256": "d14a6920528e8633919b5d2071afd3fbabae20ab5904e235d7aa15c1abfc7cb5",
+      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.4.apk",
+      "notes": "Adelsruf 0.4.4: KI-Spieler handeln jetzt aktiv auf dem Marktplatz — sie stellen bei Bedarf 1:1-Angebote ein, nehmen passende Angebote (auch deine!) an und räumen veraltete Angebote automatisch auf."
     }
   }
 }
