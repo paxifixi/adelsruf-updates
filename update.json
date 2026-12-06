@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.paxifixi.adelsruf": {
-      "versionCode": 60,
-      "versionName": "0.4.4.1",
-      "size": 18238301,
-      "sha256": "5fe2754296feb54ba64432d8492d9ad0fea5bdbdf9596679869e47451cac2ec7",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.4.1.apk",
-      "notes": "Adelsruf 0.4.4.1: Adelshof zeigt jetzt Adelsgeschlechter-Limit, aktuell noch erzeugbare AGs sowie fehlende Goldmünzen für das nächste AG-Limit."
+      "versionCode": 61,
+      "versionName": "0.4.4.2",
+      "size": 18238353,
+      "sha256": "85d2e455ad5cd89e1fb17798fae4d70de5b1884800411a65b385bbfa979652e5",
+      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.4.2.apk",
+      "notes": "Adelsruf 0.4.4.2: Im Farm-Manager sind jetzt auch reine Späh-Vorlagen (z. B. nur 1 Späher ohne Beutetruppen) zum regelmäßigen Scannen möglich."
     }
   }
 }
