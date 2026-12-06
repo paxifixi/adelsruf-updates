@@ -1,12 +1,9 @@
 {
-  "apps": {
-    "de.paxifixi.adelsruf": {
-      "versionCode": 55,
-      "versionName": "0.4.0",
-      "size": 18233293,
-      "sha256": "f5099ad037c446b318efc820eb24880152af0af56484a8f77cdf7729a5a57c8d",
-      "url": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.0.apk",
-      "notes": "Adelsruf 0.4.0: Die-Stämme-Original-Weltkarte (ohne Tap-Zentrieren), DS-Belohnungssystem (Mensch & KI), frühes KI-Farmen mit Pause & Adelshof 2500-5000 Pkt., Befehls-Details, Einheiten-Info, Stufentabellen, DS-Erfolge, Berichte-Nav-Fix, Baumanager-Fixes, Farm-Manager Pro & Startmenü mit Welten-Umbenennen."
-    }
-  }
+  "versionCode": 56,
+  "versionName": "0.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/paxifixi/adelsruf-updates/main/releases/adelsruf-0.4.1.apk",
+  "size": 18234405,
+  "sha256": "6d6e235dd56b3e9f3f6e2078d3116a69c4f050d475dc6e583e0d3a6d91bd8007",
+  "releasedAt": "2026-12-06T06:07:09Z",
+  "notes": "0.4.1: Rückwirkende Gebäudebelohnungen für laufende Welten (Mensch & KI) + Nachberechnungsdauer pro Spielgeschwindigkeit (1× bis 1000×) individuell einstellbar."
 }
